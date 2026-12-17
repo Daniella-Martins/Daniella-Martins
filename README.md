@@ -23,8 +23,6 @@ Meu Portfólio
 
 Desafio 2 — Formulário de inscrição
 
-### Desafio 2 — Formulário de Inscrição
-
 - Projeto desenvolvido em dupla durante o Programa Trilhas.
 - [Visualizar projeto](https://jpcostaz.github.io/trilhas-desafio-forms/)
 
