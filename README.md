@@ -18,7 +18,8 @@ Atualmente, estou desenvolvendo meus conhecimentos em criação de páginas web,
 Meu Portfólio
 
 - Projeto pessoal desenvolvido durante o Programa Trilhas.
-- "Acessar repositório" (https://github.com/Daniella-Martins/meu-portfólio)
+- [Acessar site publicado](https://daniella-martins.github.io/meu-portfolio/)
+- [Ver código no GitHub](https://github.com/Daniella-Martins/meu-portfolio)
 
 Desafio 2 — Formulário de inscrição
 
