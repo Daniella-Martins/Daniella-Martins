@@ -1,16 +1,34 @@
-## Hi there 👋
+Olá! 👋 Eu sou Daniella Martins
 
-<!--
-**Daniella-Martins/Daniella-Martins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedora Front-end em formação | Programa Trilhas
 
-Here are some ideas to get you started:
+Sou estudante de desenvolvimento Front-end e estou construindo minha trajetória na tecnologia por meio de estudos, desafios práticos e projetos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, estou desenvolvendo meus conhecimentos em criação de páginas web, estruturação de conteúdo e estilização de interfaces.
+
+💻 Tecnologias e conhecimentos
+
+- HTML5
+- CSS3
+- Desenvolvimento Web
+- Git e GitHub
+
+🚀 Projetos
+
+Meu Portfólio
+
+- Projeto pessoal desenvolvido durante o Programa Trilhas.
+- "Acessar repositório" (https://github.com/Daniella-Martins/meu-portfólio)
+
+Desafio 2 — Formulário de inscrição
+
+- Projeto desenvolvido em dupla durante o Programa Trilhas.
+- "Visualizar projeto" (https://jpcostaz.github.io/trilhas-desafio-forms/)
+
+🎯 Objetivo
+
+Continuar aprendendo, desenvolver projetos práticos e evoluir como profissional na área de tecnologia.
+
+📫 Contato
+
+- GitHub: "Daniella-Martins" (https://github.com/Daniella-Martins)
